@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-1. Telling Chaplain what to test
+1. [Telling Chaplain what to test](#1-telling-chaplain-what-to-test)
 2. Running and blessing tests
 3. Grouping tests together
 4. Housekeeping with before() and after()
@@ -64,5 +64,5 @@ The request property accepts any and all options that the [request module](http:
 
 You might notice that we told Chaplain **what** to test, but we didn't say what we **expect** of those endpoints. And we don't have to - that's the beauty of it!
 
-## 2. Running Chaplain tests
+## 2. Running your tests
 
